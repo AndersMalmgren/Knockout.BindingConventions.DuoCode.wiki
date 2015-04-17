@@ -14,4 +14,4 @@ You can bind it to a view using the convention below were _sampleView_ is a inst
 <div data-name="sampleView"></div>
 ```
 
-This will be resolved by the template convention and custom DuoCode view locator to a view name named _ViewModels.SampleView_
+This will be resolved by the template convention and custom DuoCode view locator to a view named _ViewModels.SampleView_
