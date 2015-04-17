@@ -7,5 +7,5 @@ _Knockout.BindingConventions_ aims to add _Caliburn.Micro_ style conventions to 
 DuoCodes C# to Javascript compiler changes this. 
 
 * Start with [hooking up the library](https://github.com/AndersMalmgren/Knockout.BindingConventions.DuoCode/wiki/Init)
-* View locator
+* [View locator](https://github.com/AndersMalmgren/Knockout.BindingConventions.DuoCode/wiki/ViewLocator)
 * IResult async state machine
