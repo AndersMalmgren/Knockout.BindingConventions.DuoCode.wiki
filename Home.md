@@ -8,4 +8,4 @@ DuoCodes C# to Javascript compiler changes this.
 
 * Start with [hooking up the library](https://github.com/AndersMalmgren/Knockout.BindingConventions.DuoCode/wiki/Init)
 * [View locator](https://github.com/AndersMalmgren/Knockout.BindingConventions.DuoCode/wiki/ViewLocator)
-* IResult async state machine
+* [IResult async state machine](https://github.com/AndersMalmgren/Knockout.BindingConventions.DuoCode/wiki/IResult-state-machine)
