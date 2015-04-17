@@ -62,4 +62,4 @@ public class ConfirmResult : Result
 }
 ```
 
-The important parts are the _Execute_ method and the _Completed_ which are the two members of the _IResult_ interface. Execute is the method that will execute the behavior of said result. When the Result is done, either async through for example ajax or sync call the _Completed_ event and the library will continue to the next result.
+The important parts are the _Execute_ method and the _Completed_ event which are the two members of the _IResult_ interface. Execute is the method that will execute the behavior of said result. When the Result is done, either async through for example ajax or sync call the _Completed_ event and the library will continue to the next result.
